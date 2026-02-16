@@ -1,0 +1,66 @@
+@import './base.css';
+
+/* Pawnshop-Themed Color Palette */
+:root {
+  /* Primary Colors */
+  --color-navy: #0a1929;
+  --color-navy-light: #1a2952;
+  --color-navy-lighter: #2d3e5f;
+
+  /* Secondary Colors */
+  --color-blue: #1e5a96;
+  --color-blue-light: #2b7ab1;
+
+  /* Accent Colors */
+  --color-green: #2d5a2d;
+  --color-green-light: #3d7a3d;
+  --color-green-bright: #4a9d5f;
+
+  /* Gold Accents */
+  --color-gold: #d4af37;
+  --color-gold-dark: #b8941f;
+  --color-gold-light: #f0e6d2;
+
+  /* Warning/Urgent Colors */
+  --color-red: #c41e3a;
+  --color-red-light: #e74c3c;
+  --color-yellow: #f39c12;
+
+  /* Neutral Colors */
+  --color-text-dark: #0a1929;
+  --color-text-light: #e8e8e8;
+  --color-bg-light: #f8f9fa;
+  --color-border: #3d3d3d;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #app {
+  width: 100%;
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#app {
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: var(--color-gold);
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+a:hover {
+  color: var(--color-gold-light);
+  text-shadow: 0 0 5px rgba(212, 175, 55, 0.3);
+}
+
+button {
+  font-family: inherit;
+}
